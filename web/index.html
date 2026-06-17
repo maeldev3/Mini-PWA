@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="SACPA Terrain - saisie terrain des interventions">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="SACPA Terrain">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>SACPA Terrain</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!--
+    Requis par supabase_flutter (chaîne de dépendances gotrue -> passkeys),
+    même si l'app n'utilise pas l'authentification par passkey. Sans ce
+    script, le SDK lève "Passkeys Web SDK not loaded" au démarrage sur le
+    web. Voir https://pub.dev/packages/passkeys#web
+  -->
+  <script
+    src="https://github.com/corbado/flutter-passkeys/releases/download/2.4.0/bundle.js"
+    type="application/javascript"
+  ></script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async=""></script>
+</body>
+</html>
